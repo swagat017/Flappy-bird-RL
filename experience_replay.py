@@ -1,7 +1,7 @@
 from collections import deque
 import random
 
-class Replay_memory:
+class ReplayMemory:
 
     # Create FIFO queue - Experience replay
     def __init__(self, maxlen, seed=None):
